@@ -44,4 +44,4 @@ Please review your email, vendor portals, and chat logs for the past AY.
 * [`skills/sop-runbook-builder/SKILL.md`](../../skills/sop-runbook-builder/SKILL.md) — turn repeat hidden tasks into a one-page SOP so they stop living in chat.
 * [`skills/executive-board-briefing/SKILL.md`](../../skills/executive-board-briefing/SKILL.md) — turn the closed register into a budget and staffing brief.
 
-**Next Step →** [Hiring for Calm](../../03-TEAM-CULTURE/hiring-for-calm.md)
+**Next Step →** [Annual Evidence-Based IT Staff KPIs](../02-annual-kpi-evidence/annual-kpi-guide.md)

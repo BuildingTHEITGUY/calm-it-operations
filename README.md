@@ -22,7 +22,7 @@ It now serves two readers:
 
 * **[`00-START-HERE`](./00-START-HERE/)**: **Start Here: Visual Walkthrough & Role Paths.** Onboarding for IT Managers, Directors, and higher-ed IT leaders.
 * **[`01-FOUNDATION`](./01-FOUNDATION/)**: The mindset: Stability > Speed.
-* **[`02-THE-PLAYBOOK`](./02-THE-PLAYBOOK/)**: Practical templates (Excel) & guides.
+* **[`02-THE-PLAYBOOK`](./02-THE-PLAYBOOK/)**: Practical templates (Excel) & guides — [`01-annual-closure`](./02-THE-PLAYBOOK/01-annual-closure/ay-closure-guide.md) for hidden-work capture, and [`02-annual-kpi-evidence`](./02-THE-PLAYBOOK/02-annual-kpi-evidence/annual-kpi-guide.md) for evidence-based staff KPIs.
 * **[`03-TEAM-CULTURE`](./03-TEAM-CULTURE/)**: Hiring & preventing burnout.
 * **[`04-GOVERNANCE-AUDIT`](./04-GOVERNANCE-AUDIT/)**: ISO 27001 & Audit readiness.
 * **[`05-UNWRITTEN-RULES`](./05-UNWRITTEN-RULES/)**: Managing politics and saying "No".
@@ -33,7 +33,8 @@ It now serves two readers:
 1.  Open **[`00-START-HERE/how-to-use-this.md`](./00-START-HERE/how-to-use-this.md)** and pick a role path.
 2.  Walk the folders in order, from mindset to unwritten rules.
 3.  When you reach annual closure, download [`ay-closure-template.xlsx`](./02-THE-PLAYBOOK/01-annual-closure/ay-closure-template.xlsx) and capture "Hidden Work" (Non-ITSM tickets).
-4.  Load the matching skill from [`skills/`](./skills/) when a live job appears: a board paper, an audit, a vendor quote, a survey, or an SOP.
+4.  When you set staff goals, download [`it-staff-kpi-evidence-tracker.xlsx`](./02-THE-PLAYBOOK/02-annual-kpi-evidence/it-staff-kpi-evidence-tracker.xlsx) and run the [annual KPI evidence guide](./02-THE-PLAYBOOK/02-annual-kpi-evidence/annual-kpi-guide.md): paired KPIs in January, proof in 1:1s, ratings in December.
+5.  Load the matching skill from [`skills/`](./skills/) when a live job appears: a board paper, an audit, a vendor quote, a survey, or an SOP.
 
 ## AI Agent Skills (13 Ready-to-Use Playbooks)
 
