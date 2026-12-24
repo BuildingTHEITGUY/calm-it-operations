@@ -1,5 +1,7 @@
 # 📘 Guide: Academic Year IT Operations Closure
 
+![From hidden work to budget defense](../../assets/hidden-work-flow.png)
+
 ## 🎯 Purpose
 To capture all operational work that happened **outside** our main ticketing system (ITSM).
 *(e.g., work done via Vendor Portals, WhatsApp, Direct Emails, Admin Consoles).*
@@ -37,3 +39,9 @@ Please review your email, vendor portals, and chat logs for the past AY.
 
 ---
 **Remember:** If it isn't written down, it didn't happen. Help us protect the team's effort by recording it.
+
+## Related AI Skills
+* [`skills/sop-runbook-builder/SKILL.md`](../../skills/sop-runbook-builder/SKILL.md) — turn repeat hidden tasks into a one-page SOP so they stop living in chat.
+* [`skills/executive-board-briefing/SKILL.md`](../../skills/executive-board-briefing/SKILL.md) — turn the closed register into a budget and staffing brief.
+
+**Next Step →** [Hiring for Calm](../../03-TEAM-CULTURE/hiring-for-calm.md)
