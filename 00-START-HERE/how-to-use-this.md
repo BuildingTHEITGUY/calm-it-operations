@@ -14,7 +14,7 @@ Read [`the-it-manager-manifesto.md`](./the-it-manager-manifesto.md), then [`01-F
 * Skills: [`good-strategy-bad-strategy`](../skills/good-strategy-bad-strategy/SKILL.md), [`high-output-management`](../skills/high-output-management/SKILL.md)
 
 ### Stage 2 — Days 16–35: Stabilize Operations & Capture Hidden Work
-Open [`02-THE-PLAYBOOK/01-annual-closure`](../02-THE-PLAYBOOK/01-annual-closure/ay-closure-guide.md). Start the hidden-work register. Put a triage rotation in place with [`protecting-focus-time.md`](../03-TEAM-CULTURE/protecting-focus-time.md).
+Open [`02-THE-PLAYBOOK/01-annual-closure`](../02-THE-PLAYBOOK/01-annual-closure/ay-closure-guide.md) and [`02-THE-PLAYBOOK/02-annual-kpi-evidence`](../02-THE-PLAYBOOK/02-annual-kpi-evidence/annual-kpi-guide.md). Start the hidden-work register. If the year is starting, set paired staff KPIs and open the evidence log. Put a triage rotation in place with [`protecting-focus-time.md`](../03-TEAM-CULTURE/protecting-focus-time.md).
 * Goal: every hallway ask, vendor chase, and after-hours fix has a home.
 * Skills: [`it-change-incident-discipline`](../skills/it-change-incident-discipline/SKILL.md), [`sop-runbook-builder`](../skills/sop-runbook-builder/SKILL.md)
 
@@ -56,7 +56,7 @@ Campus IT is judged by students, faculty, the library, and the academic calendar
 1. Benchmark priorities with [`educause-higher-ed-it-framework`](../skills/educause-higher-ed-it-framework/SKILL.md).
 2. Measure service quality with [`techqual-it-service-assessment`](../skills/techqual-it-service-assessment/SKILL.md).
 3. If library and IT outcomes need one picture, run [`miso-survey-it-library-assessment`](../skills/miso-survey-it-library-assessment/SKILL.md).
-4. Close the academic year with the [annual closure guide](../02-THE-PLAYBOOK/01-annual-closure/ay-closure-guide.md) so exam-season heroics become visible work.
+4. Close the academic year with the [annual closure guide](../02-THE-PLAYBOOK/01-annual-closure/ay-closure-guide.md) so exam-season heroics become visible work. Rate staff from the [annual KPI evidence guide](../02-THE-PLAYBOOK/02-annual-kpi-evidence/annual-kpi-guide.md), not from December memory.
 
 ## How to Use the AI Skills
 Copy the whole skill folder, not only the Markdown file. Setup notes live in [`skills/README.md`](../skills/README.md). Give the assistant local facts. Review the output yourself. The skill is a playbook, not a substitute for judgment.
