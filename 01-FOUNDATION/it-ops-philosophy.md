@@ -47,3 +47,9 @@ This philosophy is not about working less. It is about working with **intention*
 By removing chaos, drama, and ambiguity, we create space for the work that actually matters.
 
 **Keep it calm. Keep it running.**
+
+## Related AI Skills
+* [`skills/good-strategy-bad-strategy/SKILL.md`](../skills/good-strategy-bad-strategy/SKILL.md) — keep the philosophy from becoming a slogan with no diagnosis.
+* [`skills/high-output-management/SKILL.md`](../skills/high-output-management/SKILL.md) — turn "people are not consumables" into managerial habits.
+
+**Next Step →** [Stability Over Speed](./stability-over-speed.md)
